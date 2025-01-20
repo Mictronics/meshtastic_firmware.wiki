@@ -1,4 +1,4 @@
-# Error Codes that are shown in debug log
+Error Codes that are shown in debug log
 
 ## Critical Errors
 
