@@ -1,4 +1,4 @@
-Error Codes that are shown in debug log
+Meshtastic firmware error Codes that are shown in debug log.
 
 ## Critical Errors
 
