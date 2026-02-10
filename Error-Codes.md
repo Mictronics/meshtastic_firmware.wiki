@@ -40,6 +40,8 @@ Source [mesh.pb.h](https://github.com/Mictronics/meshtastic_firmware/blob/master
 * 35 PKI_UNKNOWN_PUBKEY The receiving node does not have a Public Key to decode with.
 * 36 ADMIN_BAD_SESSION_KEY Admin packet otherwise checks out, but uses a bogus or expired session key.
 * 37 ADMIN_PUBLIC_KEY_UNAUTHORIZED Admin packet sent using PKC, but not from a public key on the admin key list.
+* 38 Airtime fairness rate limit exceeded for a packet. This typically enforced per portnum and is used to prevent a single node from monopolizing airtime.
+* 39 PKI encryption failed, due to no public key for the remote node. This is different from PKI_UNKNOWN_PUBKEY which indicates a failure upon receiving a packet.
 
 ## RadioLib Errors
 
